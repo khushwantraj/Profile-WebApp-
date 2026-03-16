@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Personal Inflation Calculator</title>
+</head>
+<body>
+    <header>
+        <h1>Personal Inflation Calculator</h1>
+    </header>
+    <main>
+        <section class="calculator">
+            <h2>Expense Inputs</h2>
+            <div id="input-section">
+                <label for="previous-expense">Previous Period Expense:</label>
+                <input type="number" id="previous-expense" />
+                <label for="current-expense">Current Period Expense:</label>
+                <input type="number" id="current-expense" />
+            </div>
+            <button id="calculate-btn">Calculate Inflation Rate</button>
+            <div id="result"></div>
+        </section>
+        <section id="insights"></section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
